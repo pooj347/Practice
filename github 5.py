@@ -10,7 +10,7 @@ num = int(input("Enter number of elements in list: "))
  
 for i in range(1, num + 1):
  
-    element= int(input("Enter elements: "))
+    element= int(input("Enter array elements: "))
  
     listn.append(element)
  
